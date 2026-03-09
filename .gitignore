@@ -1,0 +1,15 @@
+__pycache__/
+*.DS_Store
+.pytest_cache/
+
+# Build/tools
+licensetools12.0.3_win64
+
+# Model weights (too large for git)
+*.pth
+
+# Evaluation results and logs
+evaluation_results/
+evaluation_results_*
+task4_testing_results/
+*.log
